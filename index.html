@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DB_Studio privacy policy</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 1rem/1.6 "Segoe UI", system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 2rem 1rem; overflow-wrap: anywhere; }
+h1, h2 { line-height: 1.25; }
+li { margin-bottom: .6rem; }
+</style>
+</head>
+<body>
+<h1>DB_Studio privacy policy</h1>
+<p>DB_Studio is the Microsoft Store name of DB Studio, published by Amr Hassan Swelam.</p>
+<p>Effective date: 29 December 2026</p>
+<p>DB Studio is a Windows desktop application for working with MongoDB databases. This policy explains what information the application handles and where that information goes. In short, DB Studio does not collect information about you, does not include analytics or advertising, and does not send anything to its publisher.</p>
+<h2>Information the application stores on your PC</h2>
+<p>DB Studio stores the following on your PC, in your Windows user profile, so the application can work:</p>
+<ul>
+<li>Connection profiles: names, server addresses, options and user names. Passwords, keys and other secrets are encrypted with Windows Data Protection (DPAPI) for your Windows account and never written in plain text.</li>
+<li>Settings, open tabs, saved queries, query history, snippets, scripts and scheduled jobs.</li>
+<li>An audit log of connections, writes, administrative operations and external tools. It records metadata (time, connection name, server host, database user, database, collection, operation and document count) and never document contents. A separate log records when the AI assistant was used, without your questions or its answers.</li>
+<li>Diagnostic log files. Connection strings are written with their passwords removed.</li>
+</ul>
+<p>This information stays on your PC. You can delete it at any time by deleting the DB Studio data folders in your user profile (<code>%APPDATA%\ForgeStudio</code> and <code>%LOCALAPPDATA%\ForgeStudio</code>). Uninstalling DB Studio also removes the data Windows keeps privately for the app.</p>
+<h2>Network connections the application makes</h2>
+<p>DB Studio connects only to services that you configure or ask it to use:</p>
+<ul>
+<li><strong>Your database servers.</strong> DB Studio connects to the MongoDB servers you add, and, when you use import features, to the MySQL, PostgreSQL, SQL Server or SQLite sources you choose, through any SSH tunnel host you set up. Data read from or written to those servers goes only between your PC and those servers.</li>
+<li><strong>AI assistant (optional, off until you agree).</strong> If you use the AI assistant, DB Studio sends your question and a summary of the database (collection names, field names and types, and index keys) to the AI service you choose: the Claude Code or Codex command-line tool installed on your PC (which uses your own sign-in with Anthropic or OpenAI), or an API service you configure in Settings with your own key. Sample documents are sent only if you tick "Include sample documents", with sensitive values removed. Connection strings, passwords and server addresses are never sent. The AI provider processes the request under the terms of your account with that provider. DB Studio asks for your consent before the first request.</li>
+<li><strong>Job notifications (optional).</strong> If you set up email or webhook notifications for scheduled jobs, DB Studio sends the job name and description, status, timing, the name of your PC and, when a job fails, up to ten lines of its log to the mail server or webhook address you configure (for example Slack or Microsoft Teams). Passwords are removed.</li>
+<li><strong>Backup storage (optional).</strong> If you start a Percona hot backup to an S3-compatible bucket, DB Studio passes the bucket settings you enter to your database server, and the server writes the backup to that bucket.</li>
+</ul>
+<ul>
+<li><strong>Sign-in and certificate checks.</strong> If a connection uses single sign-on or cloud authentication, your identity provider is contacted. Windows may contact a certificate authority to check that a server certificate is valid.</li>
+</ul>
+<p>DB Studio makes no other network connections. The bundled mongosh shell has its telemetry turned off. DB Studio contains no telemetry, crash reporting service, advertising or tracking code.</p>
+<h2>Information shared with the publisher</h2>
+<p>None. The publisher of DB Studio does not receive any information from the application. If you install DB Studio from the Microsoft Store, Microsoft may collect information about the installation under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>; that collection is controlled by Microsoft, not by DB Studio.</p>
+<h2>Children</h2>
+<p>DB Studio is a tool for database professionals and is not directed at children.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="https://github.com/0xamros/db-studio-privacy/issues">https://github.com/0xamros/db-studio-privacy/issues</a> (issues are public: do not post passwords or connection strings)</p>
+</body>
+</html>
